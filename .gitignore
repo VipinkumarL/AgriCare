@@ -1,0 +1,41 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+coverage/
+
+# Python environments, caches and bytecode
+.venv/
+.venv-ml/
+.venv-tf/
+**/.venv/
+**/.venv-ml/
+**/.venv-tf/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+*.py[cod]
+
+# Local datasets, generated model binaries and logs
+ml-service/datasets/
+ml-service/data/
+ml-service/models/*.keras
+ml-service/models/*.h5
+ml-service/models/*.weights.h5
+ml-service/models/*.tflite
+*.log
+.DS_Store
+Thumbs.db
+
+!ml-service/models/groundnut_mobilenetv2.keras

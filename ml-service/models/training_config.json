@@ -1,0 +1,246 @@
+{
+  "model_version": "groundnut-mobilenetv2-v1",
+  "architecture": "MobileNetV2 with ImageNet weights and frozen feature extractor",
+  "image_size": 224,
+  "class_names": [
+    "healthy",
+    "early_leaf_spot",
+    "late_leaf_spot",
+    "nutrition_deficiency",
+    "rust",
+    "early_rust"
+  ],
+  "dataset": "Mendeley Data 22p2vcbxfk version 3",
+  "published_split_policy": "Use the workbook Train sheet for fitting/validation and the published Test sheet only for evaluation.",
+  "counts_before_filter": {
+    "train": {
+      "healthy": 1462,
+      "early_leaf_spot": 1322,
+      "late_leaf_spot": 1491,
+      "nutrition_deficiency": 1255,
+      "rust": 1315,
+      "early_rust": 1065
+    },
+    "test": {
+      "healthy": 409,
+      "early_leaf_spot": 409,
+      "late_leaf_spot": 405,
+      "nutrition_deficiency": 410,
+      "rust": 409,
+      "early_rust": 409
+    }
+  },
+  "counts_after_filter": {
+    "train": {
+      "healthy": 1453,
+      "early_leaf_spot": 1322,
+      "late_leaf_spot": 1491,
+      "nutrition_deficiency": 1247,
+      "rust": 1315,
+      "early_rust": 1064
+    },
+    "test": {
+      "healthy": 409,
+      "early_leaf_spot": 409,
+      "late_leaf_spot": 405,
+      "nutrition_deficiency": 410,
+      "rust": 409,
+      "early_rust": 409
+    }
+  },
+  "fit_images": 6314,
+  "validation_images": 1578,
+  "published_test_images": 2451,
+  "excluded_exact_duplicates": {
+    "exact_duplicate_groups": 10,
+    "conflicting_duplicate_files_excluded": 16,
+    "conflicting_duplicate_groups": [
+      {
+        "sha256": "55a19de3b55a8cf0abcd53712904cef8a030beb5f16ae17d152bc89251379550",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_00686.jpg",
+            "file_id": "IMG_00686.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_00686.jpg",
+            "file_id": "IMG_00686.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "f1f562cddcd21c5afea50d466ae1b6890a1bf6bdb4327c7878116888e7194026",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0685.jpg",
+            "file_id": "IMG_0685.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0685.jpg",
+            "file_id": "IMG_0685.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "4cdceb7b5e356a3bcbbd38197892a13b305992606c7d5168d842f40b58445745",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0686.jpg",
+            "file_id": "IMG_0686.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0686.jpg",
+            "file_id": "IMG_0686.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "1407c7cbd1e4a848e5930321db81bd0e71d144810d32830a73dd1692de0b94ff",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0688.jpg",
+            "file_id": "IMG_0688.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0688.jpg",
+            "file_id": "IMG_0688.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "b7a3f6835f6d44eb4c3bb2624547d7ad5d4720c81ae48747cb677a909348a6b6",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0963.jpg",
+            "file_id": "IMG_0963.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0963.jpg",
+            "file_id": "IMG_0963.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "0f3747e909228284fe91d8ed59a9887233ad8bb15f9f7f889729936016a36099",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0965.jpg",
+            "file_id": "IMG_0965.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0965.jpg",
+            "file_id": "IMG_0965.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "13dd56d365e0085411cb2979379cde924895bf75ccef2f3bf5e83a23e0074d14",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0966.jpg",
+            "file_id": "IMG_0966.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0966.jpg",
+            "file_id": "IMG_0966.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "524d495fa10b660758fc26bdaa962840f93f81b5ca7f78a0e9f7da1ea95dfce9",
+        "records": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\IMG_0969.jpg",
+            "file_id": "IMG_0969.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          },
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\nutrition_deficiency_1\\IMG_0969.jpg",
+            "file_id": "IMG_0969.jpg",
+            "class_name": "nutrition_deficiency",
+            "split": "train"
+          }
+        ]
+      }
+    ],
+    "same_class_duplicate_files_excluded": 2,
+    "same_class_duplicate_groups": [
+      {
+        "sha256": "1c8cb0fe7e74b44ff76fe674b170146f3d9e266072968ad1f31957c7f34fb954",
+        "retained": {
+          "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\early_rust_1\\.jpg",
+          "file_id": ".jpg",
+          "class_name": "early_rust",
+          "split": "train"
+        },
+        "excluded": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\early_rust_1\\1.jpg",
+            "file_id": "1.jpg",
+            "class_name": "early_rust",
+            "split": "train"
+          }
+        ]
+      },
+      {
+        "sha256": "e84e717522240972e7cdcbe7428664ddaa24a2058b070ddc9814ec332ec1efcc",
+        "retained": {
+          "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\90.jpg",
+          "file_id": "90.jpg",
+          "class_name": "healthy",
+          "split": "train"
+        },
+        "excluded": [
+          {
+            "path": "datasets\\groundnut\\images\\Groundnut_Leaf_dataset\\train\\healthy_leaf_1\\91_3.jpg",
+            "file_id": "91_3.jpg",
+            "class_name": "healthy",
+            "split": "train"
+          }
+        ]
+      }
+    ],
+    "unreadable_files_excluded": 0,
+    "unreadable_files": []
+  },
+  "unreadable_metadata_images_excluded": 0,
+  "epochs_requested": 10,
+  "epochs_completed": 8,
+  "batch_size": 16,
+  "seed": 42,
+  "validation_fraction_of_train_partition": 0.2,
+  "limitations": [
+    "The workbook does not provide source-photo/group IDs.",
+    "Augmented sibling images may cross the published Train/Test partitions; independent field accuracy cannot be claimed.",
+    "A Groundnut leaf image alone cannot confirm a diagnosis or determine a pesticide application."
+  ]
+}

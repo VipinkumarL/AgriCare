@@ -1,0 +1,18 @@
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.venv/
+.venv-ml/
+.venv-tf/
+.env
+# Downloaded image archives/extracted datasets are not part of the source repository.
+data/
+datasets/
+training_data/
+# Generated models can be large; retain their metadata and instructions in source control.
+models/*.keras
+models/*.h5
+models/*.weights.h5
+models/*.tflite
+
+!models/groundnut_mobilenetv2.keras
